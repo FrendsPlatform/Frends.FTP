@@ -1,0 +1,19 @@
+[
+  {
+    "Task": "Frends.FTP.ListFiles",
+    "Migrations": [
+      {
+        "Version": "2.0.0",
+        "Description": "Move FTP connection settings from Input to Connection and rename Input.Path and Input.Filename.",
+        "Migration": [
+          { "Type": "Copy", "Source": "Input.Host", "Target": "Connection.Address" },
+          { "Type": "Copy", "Source": "Input.Username", "Target": "Connection.UserName" },
+          { "Type": "Copy", "Source": "Input.Password", "Target": "Connection.Password" },
+          { "Type": "Copy", "Source": "Input.Port", "Target": "Connection.Port" },
+          { "Type": "Copy", "Source": "Input.Path", "Target": "Input.Directory" },
+          { "Type": "Copy", "Source": "Input.Filename", "Target": "Input.FileMask" }
+        ]
+      }
+    ]
+  }
+]
