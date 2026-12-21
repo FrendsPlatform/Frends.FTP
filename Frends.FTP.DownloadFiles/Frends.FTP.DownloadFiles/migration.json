@@ -1,0 +1,27 @@
+[
+  {
+    "Task": "Frends.FTP.DownloadFiles",
+    "Migrations": [
+      {
+        "Version": "2.0.0",
+        "Description": "Move the Source, Destination, and Info parameters under Input and rename ThrowErrorOnFail.",
+        "Migration": [
+          { "Type": "Copy", "Source": "Source.Directory", "Target": "Input.Source.Directory" },
+          { "Type": "Copy", "Source": "Source.FileName", "Target": "Input.Source.FileName" },
+          { "Type": "Copy", "Source": "Source.NotFoundAction", "Target": "Input.Source.NotFoundAction" },
+          { "Type": "Copy", "Source": "Source.Operation", "Target": "Input.Source.Operation" },
+          { "Type": "Copy", "Source": "Source.FileNameAfterTransfer", "Target": "Input.Source.FileNameAfterTransfer" },
+          { "Type": "Copy", "Source": "Source.DirectoryToMoveAfterTransfer", "Target": "Input.Source.DirectoryToMoveAfterTransfer" },
+          { "Type": "Copy", "Source": "Destination.Directory", "Target": "Input.Destination.Directory" },
+          { "Type": "Copy", "Source": "Destination.FileName", "Target": "Input.Destination.FileName" },
+          { "Type": "Copy", "Source": "Destination.Action", "Target": "Input.Destination.Action" },
+          { "Type": "Copy", "Source": "Info.TransferName", "Target": "Input.Info.TransferName" },
+          { "Type": "Copy", "Source": "Info.WorkDir", "Target": "Input.Info.WorkDir" },
+          { "Type": "Copy", "Source": "Info.ProcessUri", "Target": "Input.Info.ProcessUri" },
+          { "Type": "Copy", "Source": "Info.TaskExecutionID", "Target": "Input.Info.TaskExecutionID" },
+          { "Type": "Copy", "Source": "Options.ThrowErrorOnFail", "Target": "Options.ThrowErrorOnFailure" },
+        ]
+      }
+    ]
+  }
+]
